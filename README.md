@@ -95,6 +95,8 @@ Nas 10 maiores compras não sigilosas, todas aparecem sem favorecido identificad
 
 Do total de **R$ 122.252.502,30** analisado, **R$ 50.600.997,00** (**41,4%** em **38.663** transações) correspondem a gastos sigilosos e **R$ 71.651.505,30** (**58,6%** em **122.136** transações) a gastos públicos. Apenas **Polícia Federal** (**R$ 26.310.655,31**) e **Presidência da República** (**R$ 22.437.619,03**) somam **R$ 48,75 milhões**, o equivalente a **96,3%** de todo o gasto sigiloso.
 
+
+
 ![Participação do gasto sigiloso vs. público e top 5 órgãos](graficos/p13_gasto_sigiloso.png)
 
 ### 5. Evolução mensal mantém proporção relevante de sigilo ao longo do ano
